@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "VariableLibrary",
+    "displayName": "Variable Practice"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "35a4a12b-ae2c-ad48-4a31-befe43a6eeeb"
+  }
+}
