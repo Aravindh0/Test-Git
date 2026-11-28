@@ -1,0 +1,16 @@
+relationship dded6947-05a8-b676-723a-f79dc35c892a
+	fromColumn: Weather.GeographyID
+	toColumn: Geography.GeographyID
+
+relationship 1bf1b304-3284-8152-1cca-daa8ad28437a
+	fromColumn: Date.DateID
+	toColumn: Weather.DateID
+
+relationship 84e5c751-085c-a953-34ab-87b1135d178c
+	fromColumn: Trip.MedallionID
+	toColumn: Medallion.MedallionID
+
+relationship 0872bbf0-e874-f89f-928b-625947062eda
+	fromColumn: Trip.HackneyLicenseID
+	toColumn: HackneyLicense.HackneyLicenseID
+
